@@ -8,7 +8,6 @@ public class Challenge8 {
 
         for (int i = 0; i < t.length; i++) {
             int somme = 0;
-
             for (int j = i; j < t.length; j++) {
                 somme += t[j];
 
